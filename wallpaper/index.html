@@ -1,4 +1,45 @@
 <!DOCTYPE html>
-<html lang="tr"><head><meta charset="utf-8"><title>KAAN</title>
-<style>html,body{margin:0;height:100%;overflow:hidden;background:#24386e}canvas{display:block}</style></head>
-<body><script src="kaan-model.js"></script><script src="app.js"></script></body></html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MMU KAAN</title>
+<style>
+html, body { margin: 0; height: 100%; overflow: hidden; background: #24386e; }
+canvas { display: block; }
+#message {
+  position: fixed; inset: 0; box-sizing: border-box; padding: 24px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+  color: #fff; font: 17px/1.5 "Segoe UI", system-ui, sans-serif; text-align: center;
+  animation: appear .4s 1s both; /* stays hidden when loading is quick */
+}
+#message p { margin: 0; }
+#message img { width: min(320px, 80vw, 90vh); border-radius: 12px; }
+#message a { color: #ffd08a; }
+@keyframes appear { from { opacity: 0; } }
+</style>
+</head>
+<body>
+<div id="message"><p>Yükleniyor… / Loading…</p></div>
+<script>
+const message = document.getElementById('message');
+// Phones: the formation does not fit and there is no mouse to follow, so download nothing.
+const isPhone = matchMedia('(pointer: coarse)').matches && Math.min(screen.width, screen.height) < 600;
+if (isPhone) {
+  message.style.animation = 'none';
+  message.innerHTML = `
+    <img src="thumbnail.jpg" alt="MMU KAAN">
+    <p>Bu demo bilgisayarda açılır.<br>This demo runs on a computer.</p>
+    <a href="https://github.com/kaan-gul/kaan-live-wallpaper">GitHub</a>`;
+} else {
+  for (const src of ['kaan-model.js', 'app.js']) {
+    const script = document.createElement('script');
+    script.src = src;
+    script.async = false; // keep the order: model first
+    if (src === 'app.js') script.onload = () => message.remove();
+    document.body.append(script);
+  }
+}
+</script>
+</body>
+</html>

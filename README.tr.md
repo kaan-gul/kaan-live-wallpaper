@@ -17,7 +17,7 @@ Windows'ta [Lively Wallpaper](https://www.rocksdanister.com/lively/) için 3D ca
 3. Zip'i açmadan Lively penceresine sürükle.
 4. Kütüphane'de **MMU KAAN** kartına tıkla.
 
-Lively olmadan denemek için `wallpaper/index.html` dosyasını tarayıcıda aç.
+Lively olmadan denemek için bilgisayarda [canlı demoyu](https://kaan-gul.github.io/kaan-live-wallpaper/wallpaper/) aç. Yüklenmesi birkaç saniye sürer.
 
 ## Ayarlar
 

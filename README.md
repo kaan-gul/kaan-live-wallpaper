@@ -17,7 +17,7 @@ A 3D live wallpaper for [Lively Wallpaper](https://www.rocksdanister.com/lively/
 3. Drag the zip into the Lively window without extracting it.
 4. Click the **MMU KAAN** card in the library.
 
-To try it without Lively, open `wallpaper/index.html` in a browser.
+To try it without Lively, open the [live demo](https://kaan-gul.github.io/kaan-live-wallpaper/wallpaper/) in a desktop browser. It takes a few seconds to load.
 
 ## Settings
 
