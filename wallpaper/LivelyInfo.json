@@ -1,0 +1,21 @@
+{
+  "AppVersion": "2.2.1.0",
+  "Title": "MMU KAAN",
+  "Thumbnail": "thumbnail.jpg",
+  "Preview": "thumbnail.jpg",
+  "Desc": "Bulutların üzerinde kol uçuşu yapan 3D MMU KAAN, Kızılelma ve ANKA-3. Uçakların burnu fareyi takip eder.",
+  "Author": "kaan-gul (KAAN modeli: Özcan Özaltın, sketchfab.com/ozcan_36)",
+  "License": "Kod: MIT. KAAN modeli: CC BY 4.0 (değiştirildi)",
+  "Contact": "https://github.com/kaan-gul/kaan-live-wallpaper",
+  "Type": 1,
+  "FileName": "index.html",
+  "Arguments": "",
+  "IsAbsolutePath": false,
+  "Id": "mmu-kaan",
+  "Tags": [
+    "kaan",
+    "jet",
+    "3d"
+  ],
+  "Version": 1
+}
